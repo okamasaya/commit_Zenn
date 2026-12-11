@@ -6,6 +6,8 @@ topics: ["python", "pyqubo", "qubo", "最適化"]
 published: false
 ---
 
+UC_AutoMaiLに実装しているアニーリングに関する記事です、何か足しになればと思い、整理して投稿しております。
+
 10都市の巡回セールスマン問題（TSP）をQUBOにして解いたところ、制約を満たすサンプルの割合が同じ100%でも、ペナルティ係数によって最短距離との差が平均 **4.61%** から **31.64%** に広がりました。
 
 今回は、巡回順を直接入れ替える自作のシミュレーテッドアニーリング（SA）と、PyQUBOで定式化した0/1変数を探索するSAを、同じ都市座標で試します。コードはどちらもCPU上で動きます。[比較スクリプト](https://github.com/okamasaya/Sci_Calc/blob/baa028cb3a8472d09a4c7aee8d89d66502c4ff66/annealing/tsp_benchmark.py) · [計測結果CSV](https://github.com/okamasaya/Sci_Calc/blob/baa028cb3a8472d09a4c7aee8d89d66502c4ff66/annealing/results/tsp_benchmark.csv)
